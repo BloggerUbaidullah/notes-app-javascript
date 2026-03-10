@@ -1,0 +1,5 @@
+{
+  "name": "Sticky Notes",
+  "description": "A modern, minimal sticky notes web app with drag-and-drop ordering, search, and local storage sync.",
+  "requestFramePermissions": []
+}
